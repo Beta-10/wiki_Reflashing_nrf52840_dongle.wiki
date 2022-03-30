@@ -1,5 +1,5 @@
 # Introduction
-It is common to 'brick' the nRF52840 dongle and requires to re-flash the whole chipset. Due to the customised softdevice being developed at different times, we tends to flash older version of softdevice rather than updating to later version softdevice using nRF Connect tool. This page logs the step-by-step guide on how to flash the nRF52840 which is compatible with different version of softdevice and custom firmware.
+It is common to 'brick' the nRF52840 dongle and requires to re-flash the whole chipset. Due to the customised softdevice being developed at different times, we tends to flash older version of softdevice rather than updating to latter version of softdevice using nRF Connect tool. This page logs the step-by-step guide on how to flash the nRF52840 which is compatible with different version of softdevice and custom firmware.
 
 # 1. Prepare J-Link debugger
 First thing to do is to connect the J-Link to the nRF52840 dongle. And flash it with default bootloader and mbr.
