@@ -12,9 +12,9 @@ Then, invoke the bootloader using nRF Programmer, and loads the desired softdevi
 We can also load our own firmware to start using the dongle, or we can open the nRF Connect BLE tool to flash the dongle as a BLE central device.
 
 Click yes to let the BLE tool to flash the right default firmware matching the flashed softdevice.
-![Step 3-1](https://github.com/Beta-10/wiki_Reflashing_nrf52840_dongle/blob/main/002.png)
-
 ![Step 3-2](https://github.com/Beta-10/wiki_Reflashing_nrf52840_dongle/blob/main/003.png)
+
+![Step 3-1](https://github.com/Beta-10/wiki_Reflashing_nrf52840_dongle/blob/main/002.png)
 Click yes to continue
 
 # 4. Complete
