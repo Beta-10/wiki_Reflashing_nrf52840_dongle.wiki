@@ -3,7 +3,7 @@ It is common to 'brick' the nRF52840 dongle and requires to re-flash the whole c
 
 # 1. Prepare J-Link debugger
 First thing to do is to connect the J-Link to the nRF52840 dongle. And flash it with default bootloader and mbr.
-The download can be found from here: [pca10059_bootloader](https://github.com/Beta-10/wiki_Reflashing_nrf52840_dongle/blob/main/7853.pca10059_bootloader_mbr_v1.0.1.hex)
+The download can be found from here: [pca10059_bootloader](https://raw.githubusercontent.com/Beta-10/wiki_Reflashing_nrf52840_dongle/main/7853.pca10059_bootloader_mbr_v1.0.1.hex)
 
 # 2. Enter the bootloader and flash the desired softdevice and firmware
 Then, invoke the bootloader using nRF Programmer, and loads the desired softdevice. In my case, I am using softdevice s140 7.0.1 for my development environment.
